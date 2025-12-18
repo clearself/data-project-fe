@@ -1,0 +1,1 @@
+import{b as s,u as n}from"./vue-router-DZgKX6Ov.js";import{d as c,a3 as p,a6 as u}from"./@vue-C37Xz_oZ.js";const l=c({__name:"index",setup(m){const e=s(),t=n(),{params:o,query:a}=e,{path:r}=o;return t.replace({path:"/"+r,query:a}),(_,i)=>(p(),u("div"))}});export{l as default};
